@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Smart Campus</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+    <div class="login-container">
+
+        <div class="login-header">
+            <h1>🎓 Smart Campus</h1>
+            <p>Welcome to Digital College Portal</p>
+        </div>
+
+        <h2>Login to Your Account</h2>
+
+        <label>Select Login Type</label>
+
+        <select id="userRole">
+            <option value="student">Student Login</option>
+            <option value="admin">Admin Login</option>
+        </select>
+
+        <input type="text" id="username"
+        placeholder="Enter Username">
+
+        <input type="password" id="password"
+        placeholder="Enter Password">
+
+        <button onclick="loginUser()">Login</button>
+
+        <p id="loginMessage"></p>
+
+        <a href="index.html">← Back to Home</a>
+
+    </div>
+
+    <script src="login.js"></script>
+
+</body>
+</html>
